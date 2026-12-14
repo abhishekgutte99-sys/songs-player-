@@ -1,0 +1,6 @@
+{
+  "name": "VYBE",
+  "description": "Feel Every Beat. Live Every Moment. A premium music streaming web application with continuous playback, curated genres and moods, synchronized lyrics, playlists, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
